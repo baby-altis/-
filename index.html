@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MY RETRO SPACE</title>
+<meta name="claude:search" content="A personal 90s-style digital room that looks like a Windows 95 desktop. Open draggable windows for a file manager with uploads, a Winamp-style music player with visualizer, photo gallery, VHS video archive, a LIVE CAM chat room with a grid of camera windows, nicknames, group chat and online list, and a guestbook. Retro, Y2K, neocities vibe.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+<div class="scan"></div>
+<div id="desk">
+  <div class="logo">MY RETRO SPACE<small>~ welcome to my digital world ~</small><span class="clock" id="dclock"></span></div>
+  <div id="icons"></div>
+</div>
+<div id="menu" role="menu"></div>
+<div id="task"><button class="btn" id="start">⊞ START</button><div id="tabs"></div><div id="tray"><span id="cnt">♥ 000000</span><span id="tclock"></span></div></div>
+<div id="off">It's now safe to turn off<br>your computer.<br><br><button class="btn" onclick="document.getElementById('off').style.display='none'">Restart</button></div>
+
+<div id="lock" role="dialog" aria-label="Enter PIN"><div class="win act"><div class="tb"><span>🔒 Login</span></div><div class="body"><h2>MY RETRO SPACE</h2><div>Enter your 4-digit PIN to continue.</div><div id="dots"><i></i><i></i><i></i><i></i></div><div id="keys"></div><div id="lmsg" aria-live="polite"></div></div></div></div>
+<script src="js/lock.js"></script>
+
+<script src="js/core.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/windows.js"></script>
+<script src="js/files.js"></script>
+<script src="js/music.js"></script>
+<script src="js/photos.js"></script>
+<script src="js/videos.js"></script>
+<script src="js/cam.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/guestbook.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/desktop.js"></script>
+<script src="js/starfield.js"></script>
+<script src="js/visitors.js"></script>
+
+</body>
+</html>
